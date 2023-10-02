@@ -74,7 +74,7 @@ inPoint - startTime + thisProperty.propertyGroup(1)("Duration On") + thisPropert
 ```
 
 ### `Offset Time On/Off`
-`Offset Time On/Off` allows a layer's `inPoint` to be artificially adjusted. This is specifically useful when creating Essential Graphics which enable the control of `Animate On` and `Animate Off`.
+`Offset Time On/Off` allows a layer's `inPoint` and `outPoint` to be artificially adjusted. This is specifically useful when creating Essential Graphics which enable the control of `Animate On` and `Animate Off`.
  
 <img alt="AutoEaseOffsetTime" src="https://github.com/billybuehl792/Expand-After-Effects-Presets/assets/44345479/9479c2f7-e603-4ce3-899f-f8822848cc14">
 
